@@ -1,6 +1,14 @@
 # Mallow Store
 
+[![Tests](https://github.com/PrakashCyborG/mallow-project/actions/workflows/tests.yml/badge.svg)](https://github.com/PrakashCyborG/mallow-project/actions/workflows/tests.yml)
+
 Mallow Store is a Laravel application for managing products, customer records, inventory, and customer orders. It includes a browser-based store administration interface and a small JSON API for order entry, customer lookup, order history, and low-stock queries.
+
+| New order | Order details |
+|---|---|
+| ![New order page](docs/new-order.png) | ![Order details page](docs/order-detail.png) |
+
+![Product list with stock levels](docs/products.png)
 
 ## Features
 
